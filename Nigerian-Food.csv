@@ -1,8 +1,15 @@
-Calories,Dish
-250-300kcal,Amala
-300-350kcal,Jollof Rice
-350-400kcal,Fried Rice
-350-400kcal,Eba
-350-400kcal,Suya
-300-350kcal,Yam Porridge
-300-350kcal,Fufu
+Food_Name,Carbs_g,Protein_g,Fat_g,Calories
+Amala,63,3,1,273
+Jollof Rice,54,10,7,319
+Fried Rice,56,9,13,377
+Eba,88,2,1,369
+Suya,2,42,22,374
+Yam Porridge,68,5,4,328
+Fufu,78,2,1,329
+Egusi Soup,10,18,34,418
+Moin Moin,22,14,6,198
+Akara,15,6,14,210
+Efo Riro,8,16,22,294
+Dodo,48,2,11,299
+Asun,2,24,16,248
+Chin Chin,60,7,20,448
